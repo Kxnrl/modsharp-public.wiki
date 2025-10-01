@@ -11,6 +11,6 @@ You will get crash.
 Yes.
 
 # Q: How Can I Add Workshop Addon?
-Command line add arg `-dual_addon {这里填入你的workshop addon id}`。
+Command line add arg `-dual_addon {Insert your own addon id}`。
 > [!NOTE]
 > We only allow you to set 1 single addon ID. Optimize your custom resources.
