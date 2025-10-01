@@ -25,9 +25,9 @@ If you are not using Docker, please [install SteamCMD](https://developer.valveso
 > [!NOTE]
 > Example Steam RT3 installation tutorial: 
 > After you start SteamCMD, run the following commands in sequence:
-> force_install_dir ~/steamrt
-> login anonymous
-> app_update 1628350 validate
+> - force_install_dir ~/steamrt
+> - login anonymous
+> - app_update 1628350 validate
 
 > [!NOTE]
 > Please note that due to SteamRT3 limitations, we cannot use the system's .NET.

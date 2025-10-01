@@ -24,9 +24,9 @@
 如果你没有使用Docker，请自行[安装SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)，并下载Steam RT3。
 > [!NOTE]
 > 示例Steam RT3安装教程：当你启动SteamCMD以后，依次运行如下指令
-> force_install_dir ~/steamrt
-> login anonymous
-> app_update 1628350 validate
+> - force_install_dir ~/steamrt
+> - login anonymous
+> - app_update 1628350 validate
 
 > [!NOTE]
 > 请注意，由于SteamRT3的限制，我们没办法使用系统的.NET。
