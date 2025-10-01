@@ -21,3 +21,22 @@
 3. hl2sdk会极大的污染我们的项目，以及其过于重量级，所以我们干脆直接重新实现了。
 
 在我看来，Metamod已经完成了历史使命，我们该翻开新的一页了。
+
+# Q: 在哪下载？
+看[Action](https://github.com/Kxnrl/modsharp-public/actions)一栏
+
+# Q: 怎么写插件？
+https://github.com/Kxnrl/ModSharp-Module-Example
+
+# Q: 怎么装插件？
+以上述项目为例，打包至`{CS2目录}/game/sharp/modules/Sparkle`文件夹中
+
+> [!NOTE]
+> 你dll所在的地方会类似于`{CS2目录}/game/sharp/modules/Sparkle/Sparkle.dll`
+
+# Q: 我可以在不装插件的情况下启动吗？
+不能，你会当场炸。
+
+> [!NOTE]
+> 有些人反馈没有`modules`文件夹，新建一个不就好了。
+
