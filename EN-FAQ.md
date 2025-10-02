@@ -15,6 +15,13 @@ Command line add arg `-dual_addon {Insert your own addon id}`。
 > [!NOTE]
 > We only allow you to set 1 single addon ID. Optimize your custom resources.
 
+# Q: Why not consider compatibility with Metamod?
+1. Compatibility with Metamod = compatibility with hl2sdk + sourcehook + legacy issues.
+2. When we started the project back then, Metamod hadn't even completed its adaptation for Source 2.
+3. hl2sdk would heavily contaminate our project, and it is also overly cumbersome—so we simply chose to re-implement the relevant functions ourselves.
+
+In my view, Metamod has fulfilled its historical mission, and it's time for us to turn a new page.
+
 # Q: How can I download?
 Check [action](https://github.com/Kxnrl/modsharp-public/actions) tab.
 
